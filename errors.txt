@@ -1,0 +1,5 @@
+/Users/runner/work/familienplaner/familienplaner/Sources/Persistence/HouseholdRemoval.swift:2:1: warning: add '@preconcurrency' to suppress 'Sendable'-related warnings from module 'CoreData'
+/Users/runner/work/familienplaner/familienplaner/Sources/Persistence/HouseholdRemoval.swift:46:78: warning: capture of 'store' with non-Sendable type 'NSPersistentStore' in a '@Sendable' closure
+/Users/runner/work/familienplaner/familienplaner/Tests/FamilienplanerUITests/SmokeTests.swift:37: error: -[FamilienplanerUITests.SmokeTests testAccessibilityAudit] : failed - [Familie] Contrast failed – Element: "" id: "" Rahmen: ? – Contrast failed for SwiftUI.AccessibilityNode
+<unknown>:0: error: -[FamilienplanerUITests.EndToEndTests testDragMovesAppointmentLater] : Failed to get matching snapshot: No matches found for first query match sequence: `Descendants matching type Any` -> `Elements matching predicate '"undo.button" IN identifiers'`, given input App element pid: 30407
+2026-12-04 01:10:31.682 appintentsmetadataprocessor[8183:26894] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
